@@ -1,0 +1,18 @@
+[
+ {
+  "id": 853,
+  "parent": 0,
+  "author": "Diego",
+  "is_author": false,
+  "date": "2021-06-23T17:27:18",
+  "content": "<p>Qué opinas del agua con gas? Juega algún rol aquí?</p>\n"
+ },
+ {
+  "id": 860,
+  "parent": 853,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-08-20T08:22:27",
+  "content": "<p>Hola Diego, creo que tendría los efectos que comento en el post, pero hablo de manera magufa, habría que medirlo si es significativo o no. También te comento que no se me ocurre con que prueba dx medirlo, quizás con la medición de gases exhalados tras la toma de agua con gas, o niveles de gases en gasometría arterial&#8230;</p>\n<p>Un saludo!</p>\n"
+ }
+]

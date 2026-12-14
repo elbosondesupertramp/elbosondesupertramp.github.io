@@ -1,0 +1,34 @@
+[
+ {
+  "id": 957,
+  "parent": 0,
+  "author": "Francis",
+  "is_author": false,
+  "date": "2022-12-29T06:09:50",
+  "content": "<p>Muy buen artículo.</p>\n"
+ },
+ {
+  "id": 961,
+  "parent": 957,
+  "author": "admin",
+  "is_author": true,
+  "date": "2023-01-03T10:43:06",
+  "content": "<p>Hola! gracias!</p>\n"
+ },
+ {
+  "id": 1153,
+  "parent": 0,
+  "author": "Roberto",
+  "is_author": false,
+  "date": "2023-09-05T08:11:21",
+  "content": "<p>Muy buen artículo. Un pero: la parte de Vo2 Max que indica el estado de forma, sacado de Sport, no me parece correcta. Creo que es una tabla bastante exigente. </p>\n<p>Wikipedia: <a href=\"https://es.wikipedia.org/wiki/VO2_m%C3%A1x\" rel=\"nofollow ugc\">https://es.wikipedia.org/wiki/VO2_m%C3%A1x</a> por ejemplo, indica que un Vo2max entre 45-50 es un estado de forma física bueno y más de 50, excelente. </p>\n<p>A partir de 60 probablemente eres un atleta, si no de élite, cercano. Los ejemplos que pone de Vo2max como Indurain o Jornet, son simplemente leyendas del deporte a nivel histórico.</p>\n"
+ },
+ {
+  "id": 1163,
+  "parent": 1153,
+  "author": "admin",
+  "is_author": true,
+  "date": "2023-09-15T06:43:53",
+  "content": "<p>Hola me alegro que te gustase, y gracias por el comentario, si puede ser que sean estándares bastantes altos, lo puse por tener una referencia, pienso que especificar tanto quizás sea complicarse la vida, pero tener en cuenta que deberíamos de vez en cuando comprobar nuestra capacidad respiratoria, midiendo tiempo de apneas, observando nuestra fatiga en cuestas&#8230; etc es lo importante<br />\nun saludo!</p>\n"
+ }
+]

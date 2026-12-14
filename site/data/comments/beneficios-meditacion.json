@@ -1,0 +1,18 @@
+[
+ {
+  "id": 516,
+  "parent": 0,
+  "author": "Jesús",
+  "is_author": false,
+  "date": "2020-05-07T17:36:34",
+  "content": "<p>Gracias, me ha gustado volver a ver redes, programa al que estaba enganchado. Gracias al confinamiento he podido volver a meditar 10&#8242; diarios al levantarme por la mañana. Cuando vuelva a trabajar lo tendré que cambiar a la tarde, pero el hábito ya lo cogí. Un saludo.<br />\nPor cierto, ¿te llegó ya el panel IR? Yo lo espero para la próxima semana.</p>\n"
+ },
+ {
+  "id": 523,
+  "parent": 516,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-05-09T17:20:55",
+  "content": "<p>Hola, si, sin duda meditar es uno de los mejores hábitos.<br />\nPues no aun no me ha llegado la luz IR, Aliexpress se hace de rogar :(</p>\n<p>Un saludo!</p>\n"
+ }
+]

@@ -1,0 +1,66 @@
+[
+ {
+  "id": 636,
+  "parent": 0,
+  "author": "Maria",
+  "is_author": false,
+  "date": "2020-06-21T21:06:33",
+  "content": "<p>Genial artículo , donde podría conseguir más información de Peat. </p>\n<p>Gracias por tu labor</p>\n"
+ },
+ {
+  "id": 642,
+  "parent": 636,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-06-22T17:12:26",
+  "content": "<p>Hola María, pues revisa las referencias de algunos de mis post, pero en la misma web de Ray Peat tienes todos sus artículos, y en foros americanos donde vive una fauna denominada «peatarians» pueden llegar a ser muy extemistas&#8230;</p>\n<p>Aquí hay mucha información: <a href=\"https://www.functionalps.com/blog/\" rel=\"nofollow ugc\">https://www.functionalps.com/blog/</a></p>\n"
+ },
+ {
+  "id": 858,
+  "parent": 0,
+  "author": "Graciela Alegría",
+  "is_author": false,
+  "date": "2021-08-04T06:36:10",
+  "content": "<p>Excelente información.  Gracias por compartirlo. Me interesaría saber más acerca del tema. O regímenes específicos.</p>\n"
+ },
+ {
+  "id": 864,
+  "parent": 858,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-08-20T08:28:09",
+  "content": "<p>Hola Graciela gracias por el comentario!<br />\nPues en mi web hay bastante del tema, no de manera directa «come esto y no esto» ya que son talibanismos y deberiamos comer de todo sin ningun tipo de tara mental, puedes encontrar información sobre alimentos «optimos» por aquí: </p>\n<p><a href=\"/alimentos-optimos-ray-peat/\"></a></p>\n"
+ },
+ {
+  "id": 879,
+  "parent": 0,
+  "author": "gabriela",
+  "is_author": false,
+  "date": "2021-11-02T20:05:46",
+  "content": "<p>hola estoy en esa situación que a la perfección describes &#8230;. imnsomio tremendo anticuerpos de hashimoto y menopausia &#8230;. sera que tengo que comer unos 5 gramos de sal antes de acostarme ? sera mucho???? gracias</p>\n"
+ },
+ {
+  "id": 883,
+  "parent": 879,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-11-03T18:54:21",
+  "content": "<p>Hola Gabriela, antes que nada gracias por la lectura y el comentario!<br />\nPues la sal es un electrolito básico, prueba y error pero si, a la hora de la cena que esta sea rica en carbohidratos simples y con sal puede equilibrar bastante el panel hormonal durante el sueño, prueba a incluir un vaso de leche entera con colágeno sal y azúcar, aunque seguramente debas corregir mas hábitos, como comento de manera continuada en el Bosón, el contexto lo es todo<br />\nun saludo!</p>\n"
+ },
+ {
+  "id": 890,
+  "parent": 0,
+  "author": "Martin",
+  "is_author": false,
+  "date": "2021-11-08T13:06:24",
+  "content": "<p>Hola Eduardo, he visto en Youtube videos de aderentes al enfoque de Ray Peat que recomiendan evitar el Whey (la proteína de suero), tú que sugieres? gracias</p>\n"
+ },
+ {
+  "id": 891,
+  "parent": 890,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-11-08T17:58:59",
+  "content": "<p>Hola Martin, en el artículo que escribí sobre la <a href=\"/suplementacion-whey/\" rel=\"noopener\" target=\"_blank\">suplementación de Whey</a>, fundamento mi opinión.<br />\nYo consumo caseina micelar y muy muy de vez en cuando aislados o hidrolizados<br />\nUn saludo!</p>\n"
+ }
+]

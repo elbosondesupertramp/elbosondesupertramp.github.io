@@ -1,0 +1,34 @@
+[
+ {
+  "id": 880,
+  "parent": 0,
+  "author": "gerard",
+  "is_author": false,
+  "date": "2021-11-02T21:31:29",
+  "content": "<p>Fantástico artículo, muchas gracias por el esfuerzo (!)<br />\nQué recomendarías para alguien que toma (no es opcional) mucho DHA?</p>\n"
+ },
+ {
+  "id": 884,
+  "parent": 880,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-11-03T18:55:59",
+  "content": "<p>Hola, gracias a ti por la lectura!<br />\nPues dejar de tomarlo y compensar con todas las demás herramientas que comento en el Bosón, quizás con un suplemento de vitamina E que no este hecho con ácidos grasos poliinsaturados puedas compensar ese exceso de DHA<br />\nun saludo!</p>\n"
+ },
+ {
+  "id": 887,
+  "parent": 884,
+  "author": "gerard",
+  "is_author": false,
+  "date": "2021-11-03T23:03:37",
+  "content": "<p>En este caso no se puede dejar de tomar, hay beneficios claros en una enfermedad posiblemente metabólica pero sin diagnóstico. Me miro suplementos de vitamina E, gracias!</p>\n"
+ },
+ {
+  "id": 889,
+  "parent": 887,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-11-06T09:13:13",
+  "content": "<p>De nada!</p>\n"
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "id": 875,
+  "parent": 0,
+  "author": "Martin",
+  "is_author": false,
+  "date": "2021-10-31T15:23:07",
+  "content": "<p>Hola Eduardo, la verdad que muy interesante todo este enfoque, </p>\n<p>Consulto: que termómetros aconsejás para comenzar con la toma de temperatura? Los clásicos de mercurio (creo que desaconsejados actualmente por ése componente) ó alguno de otro tipo, mas modernoso? O cuál utilizas tú? </p>\n<p>Gracias</p>\n"
+ },
+ {
+  "id": 876,
+  "parent": 875,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-11-01T17:12:27",
+  "content": "<p>Hola Martin, gracias por leerme y la pregunta<br />\nYo uso uno sencillo de infrarrojos que compre por Amazon, y de vez en cuando los de la planta del Hospital donde trabajo<br />\nNo hace falta complicarse mucho, aspira a lo mas sencillo que tengas a mano. Y valora un promedio o tendencia en la medición de tu temperatura<br />\nun saludo!</p>\n"
+ }
+]

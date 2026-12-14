@@ -1,0 +1,34 @@
+[
+ {
+  "id": 838,
+  "parent": 0,
+  "author": "Charly",
+  "is_author": false,
+  "date": "2021-04-30T17:41:30",
+  "content": "<p>Hola Eduardo. Muy buen post, como siempre. Te hago una consulta, Sethh pone el helado en un día normal, en la cena. Siempre lo marcaste como un buen alimento. Sin abusar, como cualquier otro. En qué momento es mejor aprovecharlo? Post entreno? Cualquier momento en un día de entrenamiento? En la cena para mejorar la calidad del sueño? </p>\n<p>Saludos y gracias.</p>\n"
+ },
+ {
+  "id": 844,
+  "parent": 838,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-05-14T19:05:17",
+  "content": "<p>Hola Charly! Gracias por la lectura!<br />\nCreo que te encierras demasiado en los detalles, yo acostumbro a meterlos en las cenas, pero en general, esta bien siempre<br />\nun saludo!</p>\n"
+ },
+ {
+  "id": 954,
+  "parent": 0,
+  "author": "Paco de la Torre",
+  "is_author": false,
+  "date": "2022-12-27T12:05:30",
+  "content": "<p>Seth es un enfermo mental acomplejado en exceso.</p>\n"
+ },
+ {
+  "id": 960,
+  "parent": 954,
+  "author": "admin",
+  "is_author": true,
+  "date": "2023-01-03T10:42:42",
+  "content": "<p>Hola, cada uno es como es, con sus más y con sus menos, de todo se puede aprender<br />\nUn saludo!</p>\n"
+ }
+]

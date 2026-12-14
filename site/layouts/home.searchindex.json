@@ -1,0 +1,14 @@
+{{- $items := slice -}}
+{{- range where site.RegularPages "Section" "posts" -}}
+  {{- $cats := slice -}}
+  {{- range .GetTerms "categories" }}{{ $cats = $cats | append .LinkTitle }}{{ end -}}
+  {{- $items = $items | append (dict
+      "t" .Title
+      "u" .RelPermalink
+      "d" (.Date.Format "2006-01-02")
+      "c" (delimit $cats ", ")
+      "s" (.Params.excerpt | default "")
+      "b" (.Plain | truncate 6000 "")
+  ) -}}
+{{- end -}}
+{{- $items | jsonify -}}

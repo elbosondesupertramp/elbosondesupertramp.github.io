@@ -1,0 +1,50 @@
+[
+ {
+  "id": 554,
+  "parent": 0,
+  "author": "Anónimo",
+  "is_author": false,
+  "date": "2020-05-15T21:10:22",
+  "content": "<p>Soy nutritionista discrepo en la parte de optimización de la digestión.</p>\n"
+ },
+ {
+  "id": 555,
+  "parent": 554,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-05-16T08:24:16",
+  "content": "<p>Hola, gracias por el comentario. Independientemente de lo que seas, cuales son tus discrepancias por averiguar si puedo aprender y completar el post.</p>\n<p>Un saludo!</p>\n"
+ },
+ {
+  "id": 820,
+  "parent": 0,
+  "author": "Gladys",
+  "is_author": false,
+  "date": "2021-01-21T18:36:23",
+  "content": "<p>Deseo saber el nombre comercial de la progesterona en crema, si es de venta libre y si puedo comprar en Farmacias. Gracias.</p>\n"
+ },
+ {
+  "id": 822,
+  "parent": 820,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-01-28T09:22:09",
+  "content": "<p>Hola buenas, esta enlazado en la misma palabra crema de la sección de progesterona<br />\nun saludo!</p>\n"
+ },
+ {
+  "id": 824,
+  "parent": 0,
+  "author": "Claudia",
+  "is_author": false,
+  "date": "2021-02-06T18:40:10",
+  "content": "<p>Hola solo para agradecer la información, me gusto mucho su artículo.</p>\n"
+ },
+ {
+  "id": 826,
+  "parent": 824,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-02-10T10:52:24",
+  "content": "<p>Hola Claudia, me alegro. un saludo!</p>\n"
+ }
+]

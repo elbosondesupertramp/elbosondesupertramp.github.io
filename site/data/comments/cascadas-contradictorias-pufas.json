@@ -1,0 +1,34 @@
+[
+ {
+  "id": 851,
+  "parent": 0,
+  "author": "Pedro",
+  "is_author": false,
+  "date": "2021-05-30T16:42:46",
+  "content": "<p>Hola. ¿Qué dosis diarias de aspirina se recomiendan o según tu experiencia como mantenimiento o prevención? Tengo 50 años, voy al gym y hago caminatas. De momento con colón irritable y estreñimiento.</p>\n<p>Saludos.</p>\n"
+ },
+ {
+  "id": 852,
+  "parent": 851,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-06-17T08:03:42",
+  "content": "<p>Hola Pedro, no sabría recomendarte una dosis específica, deberías llevar un seguimiento con analíticas sobre todo observando los niveles de tromboxano y coagulación, pero con patología digestiva llevaría aun mas cuidado la toma de aspirina, por sus posibles efectos secundarios en el epitelio intestinal ( hemorragias digestivas) usaría muy muy bajas dosis y siempre acompañada de comidas</p>\n<p>Un saludo!</p>\n"
+ },
+ {
+  "id": 900,
+  "parent": 852,
+  "author": "jstwheels",
+  "is_author": false,
+  "date": "2022-02-26T15:11:14",
+  "content": "<p>una alternativa a la aspirina podria ser la inclusion de zanahoria cocida como medio de incrementar el acido salicilico de la dieta?</p>\n"
+ },
+ {
+  "id": 901,
+  "parent": 900,
+  "author": "admin",
+  "is_author": true,
+  "date": "2022-03-17T20:56:38",
+  "content": "<p>Hola! no lo se, de todos modos la diana y el efecto de un fármaco siempre va a ser superior como norma general al de cualquier alimento o suplemento, así que no me complicaría mucho más.</p>\n"
+ }
+]

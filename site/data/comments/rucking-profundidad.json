@@ -1,0 +1,18 @@
+[
+ {
+  "id": 925,
+  "parent": 0,
+  "author": "Roberto",
+  "is_author": false,
+  "date": "2022-08-13T14:37:34",
+  "content": "<p>Muy interesante y completo el artículo. Gracias. ¿Qué opinas del rucking por ejemplo también con una bicicleta? Para trayectos habituales que debas hacer. Muchas gracias.</p>\n"
+ },
+ {
+  "id": 929,
+  "parent": 925,
+  "author": "admin",
+  "is_author": true,
+  "date": "2022-08-21T09:16:08",
+  "content": "<p>Hola! No he realizado Rucking en bicicleta, pero me imagino que ese aumento de la intensidad estaría enfocado a la hipertrofia/fuerza del tren inferior<br />\nUn saludo!</p>\n"
+ }
+]

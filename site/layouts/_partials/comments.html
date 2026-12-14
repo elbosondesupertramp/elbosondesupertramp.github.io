@@ -1,0 +1,9 @@
+{{- /* Archived WordPress comments for this post, threaded. */ -}}
+{{- $all := index hugo.Data.comments .Slug }}
+{{- with $all }}
+<section class="comments" aria-labelledby="comments-h">
+  <h2 id="comments-h">{{ len . }} comentario{{ if ne (len .) 1 }}s{{ end }}</h2>
+  <p class="comments-note">Comentarios archivados de la versión anterior del blog. Para comentar, escríbeme por <a href="{{ site.Params.instagram }}">Instagram</a>.</p>
+  {{ partial "comment-thread.html" (dict "all" . "parent" 0) }}
+</section>
+{{- end }}

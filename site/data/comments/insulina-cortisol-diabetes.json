@@ -1,0 +1,34 @@
+[
+ {
+  "id": 761,
+  "parent": 0,
+  "author": "Cristòfol Talaveron",
+  "is_author": false,
+  "date": "2020-10-19T17:04:10",
+  "content": "<p>Buenas tardes y felicidades por el blog.</p>\n<p>Los alimentos de cargas glucémicas altas producen una liberación de insulina para poder manejar los niveles de glucosa. Está a falta de ejercicio físico se acumula en forma de triglicéridos en los adipocitos. La insulina que tiene una vida medio más larga acaba produciendo una hipoglucemia reactiva que comporta una reclutación de cortisol, glucagón y catecolaminas. Por ende una necesidad de volver a ingerir alimentos rápidamente. Este tsunami de glucosa/insulina también puede ser una arma de doble filo para nuestro entorno hormonal.<br />\nPor otro lado el tema PUFAS tiene que existir un cierto equilibrio entre las diferentes grasas en las membranas celulares.<br />\nY también en función de la zona del planeta donde vivimos.<br />\nMuchas gracias y un abrazo</p>\n"
+ },
+ {
+  "id": 763,
+  "parent": 761,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-10-25T09:31:17",
+  "content": "<p>Hola gracias por el comentario, un saludo!</p>\n"
+ },
+ {
+  "id": 802,
+  "parent": 0,
+  "author": "Lily",
+  "is_author": false,
+  "date": "2020-12-16T20:56:20",
+  "content": "<p>Excelente artículo !!!!</p>\n"
+ },
+ {
+  "id": 809,
+  "parent": 802,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-12-25T09:54:15",
+  "content": "<p>Gracias! :)</p>\n"
+ }
+]

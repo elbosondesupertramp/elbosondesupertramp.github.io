@@ -1,0 +1,49 @@
+{{ define "main" }}
+{{- $posts := where site.RegularPages "Section" "posts" }}
+<section class="masthead wrap">
+  <div class="masthead-text">
+  <h1 class="masthead-title">El Bosón de SuperTramp</h1>
+  <div class="propagator propagator-lg" aria-hidden="true"></div>
+  <div class="masthead-intro">
+    <p class="lead">Resúmenes y comentarios sobre líneas de investigación y libros, artículos sobre rendimiento deportivo, optimización del metabolismo y, en general, de la salud.</p>
+    <p>Puede que algunas ideas que aquí leas te parezcan extrañas o que van en contra del dogma actual. Mi intención no es hacerte cambiar de opinión; es hacer que pienses y que pongas en duda lo comúnmente establecido. Lo que aquí te expongo son hábitos que llevo a la práctica a diario: es mi N=1.</p>
+    <p class="signature">Eduardo Sanz</p>
+  </div>
+  </div>
+  {{- with resources.Get "images/boson-eduardo.png" }}
+  {{- $sm := .Resize "480x webp q82" }}{{ $lg := .Resize "900x webp q82" }}
+  <img class="masthead-portrait" src="{{ $lg.RelPermalink }}"
+       srcset="{{ $sm.RelPermalink }} 480w, {{ $lg.RelPermalink }} 900w"
+       sizes="(min-width: 60rem) 30rem, 80vw" width="{{ $lg.Width }}" height="{{ $lg.Height }}"
+       alt="Eduardo Sanz junto a un anillo de benceno con las palabras Calistenia, Salud, ATP, No estrés, T3 y CH">
+  {{- end }}
+</section>
+
+<div class="wrap home-grid">
+  <section class="latest" aria-labelledby="latest-h">
+    <h2 id="latest-h" class="section-title">Lo último</h2>
+    {{- range first 12 $posts }}
+      {{ partial "entry.html" . }}
+    {{- end }}
+    <p class="more"><a href="{{ "/archivo/" | relURL }}">Ver los {{ len $posts }} artículos del archivo</a></p>
+  </section>
+
+  <aside class="sidebar">
+    <form class="search-box" action="{{ "/buscar/" | relURL }}" role="search">
+      <label for="q-side">Buscar en el blog</label>
+      <div class="search-row">
+        <input id="q-side" name="q" type="search" placeholder="tiroides, magnesio, Ray Peat…">
+        <button type="submit">Buscar</button>
+      </div>
+    </form>
+    <section aria-labelledby="cats-h">
+      <h2 id="cats-h" class="section-title">Temas</h2>
+      <ul class="cat-list">
+        {{- range site.Taxonomies.categories.ByCount }}
+        <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> <span class="count">{{ .Count }}</span></li>
+        {{- end }}
+      </ul>
+    </section>
+  </aside>
+</div>
+{{ end }}

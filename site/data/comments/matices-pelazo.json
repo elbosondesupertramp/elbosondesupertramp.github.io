@@ -1,0 +1,34 @@
+[
+ {
+  "id": 840,
+  "parent": 0,
+  "author": "Manel",
+  "is_author": false,
+  "date": "2021-05-06T17:18:35",
+  "content": "<p>Muy interesante. Gracias por el currazo de resumir y concretar parte de la sabiduría de Sethh.<br />\nUn saludo!</p>\n"
+ },
+ {
+  "id": 846,
+  "parent": 840,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-05-14T19:06:31",
+  "content": "<p>Hola Manuel, de nada!<br />\nAsi aprendemos todos y ponemos bien los puntos sobre las ies!</p>\n"
+ },
+ {
+  "id": 893,
+  "parent": 0,
+  "author": "Leo",
+  "is_author": false,
+  "date": "2021-11-18T14:47:31",
+  "content": "<p>Excelente aporte y resumen del amigo sethh, muy interesante, didáctico y práctico.</p>\n"
+ },
+ {
+  "id": 898,
+  "parent": 893,
+  "author": "admin",
+  "is_author": true,
+  "date": "2022-01-05T16:19:45",
+  "content": "<p>Hola, gracias!</p>\n"
+ }
+]

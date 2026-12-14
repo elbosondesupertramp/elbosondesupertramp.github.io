@@ -1,0 +1,6 @@
+# Raw WordPress export: kept locally as a backup, not published.
+export/
+site/public/
+site/resources/
+site/.hugo_build.lock
+*.part

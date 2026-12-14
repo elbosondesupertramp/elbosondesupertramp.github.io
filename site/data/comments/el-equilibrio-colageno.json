@@ -1,0 +1,34 @@
+[
+ {
+  "id": 93,
+  "parent": 0,
+  "author": "Fernando",
+  "is_author": false,
+  "date": "2019-11-15T06:53:21",
+  "content": "<p>Enhorabuena por el artículo. Te querría preguntar acerca de ingerir la glicina a granel, disuelta en agua, como una cucharadita en medio vaso de agua. ¿Sería igual de absorbible por el organismo que tomar colágeno hidrolizado o láminas de gelatina? Mil gracias.</p>\n<p>PD: Me refiero concretamente a esta glicina.<br />\n<a href=\"https://www.amazon.es/Glicina-fabricado-Alemania-glicina-ingesta/dp/B077Z5S7WS/\" rel=\"nofollow ugc\">https://www.amazon.es/Glicina-fabricado-Alemania-glicina-ingesta/dp/B077Z5S7WS/</a></p>\n"
+ },
+ {
+  "id": 94,
+  "parent": 93,
+  "author": "admin",
+  "is_author": true,
+  "date": "2019-11-15T11:09:13",
+  "content": "<p>Hola, pienso que sí, en el organismo los alimentos acaban utilizándose como compuestos químicos, quiero decir, no hay diferencia entre la glucosa de la fruta que la glucosa del azúcar de mesa. En lo referido al colágeno pasa igual.</p>\n<p>Gracias y un saludo!</p>\n"
+ },
+ {
+  "id": 199,
+  "parent": 0,
+  "author": "Fernando",
+  "is_author": false,
+  "date": "2020-02-06T13:10:47",
+  "content": "<p>Acabo de pedir la proteina que recomiendas. Tomaba el colagejo de «la justicia» pero aparte de que es malisimo de sabor no se si le veo gran absorcion. Gelatina probare la que dices porque he buscado y no encontraba una de origen animal en los super, si que en iherv y demas hay algo.</p>\n"
+ },
+ {
+  "id": 201,
+  "parent": 199,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-02-09T18:19:48",
+  "content": "<p>Bien, yo esa consumo actualmente y también laminas de gelatina que venden en mercadona, disueltas en leche caliente por ejemplo.</p>\n"
+ }
+]

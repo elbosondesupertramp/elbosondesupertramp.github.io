@@ -1,0 +1,66 @@
+[
+ {
+  "id": 198,
+  "parent": 0,
+  "author": "FErnando",
+  "is_author": false,
+  "date": "2020-02-06T12:37:09",
+  "content": "<p>excelente articulo, se agradece mucho el resumen, me apunto lo del colageno aunque estoy a la espera que traigan caldo de huesos deshidratado a mi tienda favorita pero la opcion del colageno hidrolizado me parece aceptable.</p>\n"
+ },
+ {
+  "id": 200,
+  "parent": 198,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-02-09T18:18:50",
+  "content": "<p>Muchas gracias! En mercadona venden laminas de gelatina en la sección de postres que también sirve.<br />\nUn saludo</p>\n"
+ },
+ {
+  "id": 813,
+  "parent": 0,
+  "author": "Anónimo",
+  "is_author": false,
+  "date": "2021-01-08T20:25:28",
+  "content": "<p>Muchas gracias por este resumen, me ayudado bastante 😁</p>\n"
+ },
+ {
+  "id": 817,
+  "parent": 813,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-01-15T09:25:01",
+  "content": "<p>Hola, me alegro.<br />\nUn saludo!</p>\n"
+ },
+ {
+  "id": 870,
+  "parent": 0,
+  "author": "Anónimo",
+  "is_author": false,
+  "date": "2021-10-02T16:03:51",
+  "content": "<p>Gracias por el reportaje, me es de gran ayuda. Sería mucho pedir si pudieras escribir sobre lo que opina Ray Peat de la intolerancia a la histamina?<br />\nUn saludo.</p>\n"
+ },
+ {
+  "id": 872,
+  "parent": 870,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-10-16T07:55:20",
+  "content": "<p>Gracias! Pues si es un tema muy interesante, me lo apunto!<br />\nUn saludo!</p>\n"
+ },
+ {
+  "id": 976,
+  "parent": 198,
+  "author": "Óscar",
+  "is_author": false,
+  "date": "2023-03-31T17:12:12",
+  "content": "<p>Dónde compras el caldo de huesos desidratado?</p>\n"
+ },
+ {
+  "id": 977,
+  "parent": 976,
+  "author": "admin",
+  "is_author": true,
+  "date": "2023-04-02T08:32:17",
+  "content": "<p>Hola, no compro tal producto&#8230; Compenso de vez en cuando, con glicina en polvo sobre todo en temporadas donde como mucha carne.<br />\nUn saludo!</p>\n"
+ }
+]

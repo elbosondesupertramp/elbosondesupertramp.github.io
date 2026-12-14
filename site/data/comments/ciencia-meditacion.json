@@ -1,0 +1,18 @@
+[
+ {
+  "id": 839,
+  "parent": 0,
+  "author": "Mr.AA",
+  "is_author": false,
+  "date": "2021-05-02T21:24:06",
+  "content": "<p>Podrias hablar del cbd?</p>\n"
+ },
+ {
+  "id": 845,
+  "parent": 839,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-05-14T19:05:46",
+  "content": "<p>Hola, pues la verdad que es un tema que no me llama nada, así que nope&#8230;</p>\n"
+ }
+]

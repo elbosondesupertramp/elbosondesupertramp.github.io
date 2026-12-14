@@ -1,0 +1,34 @@
+[
+ {
+  "id": 79,
+  "parent": 0,
+  "author": "Jesús",
+  "is_author": false,
+  "date": "2019-10-12T18:12:54",
+  "content": "<p>Hola Daniel, tengo hipotiroidismo subclínico desde hace un par de años pero no tengo ningún síntoma típico del hipo. Así que mi médico no me recomienda recetar todavía tiroxina. Pero viendo todos los beneficios qué indica  Broda Barnes para tiroides, cardiovascular y colesterol ¿sería bueno que empezara a tomar la pastilla?</p>\n"
+ },
+ {
+  "id": 81,
+  "parent": 79,
+  "author": "admin",
+  "is_author": true,
+  "date": "2019-10-15T08:57:57",
+  "content": "<p>Hola Jesús, no se quien es Daniel, yo soy Eduardo.<br />\nGracias por comentar y preguntar, yo no puedo darte esa recomendación, esa decisión corresponde a facultativo médico, lo que te recomendaria seria optimizar tu entorno hormonal sobre todo a favor de la tiroides, cambiando tu ambiente y observar si vas a mejor, para así en última instancia valorar con un endocrino si tomar hormona tiroidea, y en ese caso ten cuidado de tomar solo T4, una mezcla de T3 y T4 es más fisiológica,<br />\nEn mi web trato estos temas sobre optimización de metabolismo y hormonas, espero que te sirva la informacion aqui redactada, y si no, que no te de palo contactarme de nuevo con preguntas concretas te ayudare en lo que pueda!<br />\nUn saludo!</p>\n"
+ },
+ {
+  "id": 82,
+  "parent": 81,
+  "author": "Jesús",
+  "is_author": false,
+  "date": "2019-10-16T09:18:30",
+  "content": "<p>Perdona Eduardo supertramp, se me ha ido la pelota con el nombre. Por supuesto que la última decisión de la receta la tiene el médico pero me sirve tu indicación de mezclar t3 y t4 para que sea más efectiva así se lo comentaré a mi médico si alguna vez me lo receta.<br />\nSeguiré estimulando con mi lámpara  IR por las noches antes de acostarme un rato la zona de la tiroides (entre otras partes). Muchas gracias, seguimos interactuando por Twitter y perdona por la equivocación del nombre. que por cierto el otro día al ver la película «hacia rutas salvajes» me acordé de ti porque también el personaje se pone de apellido supertramp. Un saludo.</p>\n"
+ },
+ {
+  "id": 83,
+  "parent": 82,
+  "author": "admin",
+  "is_author": true,
+  "date": "2019-10-17T07:58:29",
+  "content": "<p>Jajajaja no pasa nada por la confusión del nombre, tengo pendientes escribir unos pequeños post sobre luz infrarroja aplicada en el hígado y la tiroides (estudios en ratones), así que estate atento! la verdad que ese biohack a mi me gusta mucho, y también quiero subir el resumen del libro » detengan la locura tiroidea» en donde menciona los beneficios de la glándula tiroidea disecada y si no es posible una combinación de T3 y T4 pero nunca T4 de forma crónica, suele generar problemas, el libro esta en español te recomiendo leerlo!<br />\nY si esa pelicula me encantó, de ahí el nombre de la web<br />\nMantenemos el contacto, un saludo!</p>\n"
+ }
+]

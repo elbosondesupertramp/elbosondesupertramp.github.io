@@ -1,0 +1,82 @@
+[
+ {
+  "id": 571,
+  "parent": 0,
+  "author": "Toni Martí",
+  "is_author": false,
+  "date": "2020-05-24T15:37:54",
+  "content": "<p>Información de gran calidad!</p>\n"
+ },
+ {
+  "id": 572,
+  "parent": 571,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-05-25T08:20:41",
+  "content": "<p>Hola Toni! muchas gracias</p>\n"
+ },
+ {
+  "id": 612,
+  "parent": 571,
+  "author": "Victor",
+  "is_author": false,
+  "date": "2020-06-17T21:58:50",
+  "content": "<p>Has investigado tambien el tema de las fuerzas mecanicas en la “scalp” (expansion craneal) y un exceso de oxigenacion como Una de las posibles causas aparte de las hormonales?</p>\n"
+ },
+ {
+  "id": 617,
+  "parent": 612,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-06-18T05:44:27",
+  "content": "<p>Hola Victor, si he leido un poco sobre ello, pero no lo he introducido, quizás en futuros post.</p>\n<p>Gracias por el comentario y la idea, un saludo!</p>\n"
+ },
+ {
+  "id": 830,
+  "parent": 0,
+  "author": "Dani",
+  "is_author": false,
+  "date": "2021-03-20T20:11:31",
+  "content": "<p>Muy buena información!</p>\n<p>Por curiosidad, que efectos a largo plazo tiene el finasteride tomado de forma oral? Son efectos que todos terminaran padeciendo tarde o temprano?</p>\n<p>Gracias!</p>\n"
+ },
+ {
+  "id": 831,
+  "parent": 830,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-03-30T07:34:13",
+  "content": "<p>Hola gracias por la lectura  y el comentario!<br />\nPues, hablo de palabra sin experiencia clínica, pero, inhibir el eje androgénico a nivel sistemático es muy mala idea, ya que la salud del hombre depende de la testosterona.<br />\nAsí que, si a largo plazo habrá efectos.</p>\n<p>Un saludo!</p>\n"
+ },
+ {
+  "id": 841,
+  "parent": 0,
+  "author": "Jose",
+  "is_author": false,
+  "date": "2021-05-06T22:20:58",
+  "content": "<p>Buenas nose que te refieres que la caída tiene que ver con la prolactina elevada , yo la tengo elevada , un saludo!!</p>\n"
+ },
+ {
+  "id": 847,
+  "parent": 841,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-05-14T19:07:03",
+  "content": "<p>A que en general es una hormona asociada al estrés.<br />\nUn saludo!</p>\n"
+ },
+ {
+  "id": 848,
+  "parent": 0,
+  "author": "Dani",
+  "is_author": false,
+  "date": "2021-05-20T08:35:24",
+  "content": "<p>Hola, ¿podrías explicar con más detalle lo siguiente?</p>\n<p>» añadir frío para favorecer la absorción local y penalizar la sistémica»</p>\n"
+ },
+ {
+  "id": 850,
+  "parent": 848,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-05-24T18:57:08",
+  "content": "<p>Hola Dani, pues que en el concepto de aplicar una terapia para un cuero cabelludo con el folículo piloso inflamado, o para aumentar la vascularización usaría terapias de contraste con frío, bien puede ser una ducha de contraste agua fría-caliente, combinar sauna-baños fríos, aplicar hielo en la zona, etc.</p>\n<p>La idea de mis artículos no es dar soluciones especificas, sino, abrir líneas de investigación diferentes, sin duda, que desconozco mucho de lo que comento y considero a veces que me la juego bastante cuando realizo afirmaciones&#8230;</p>\n<p>Un saludo!</p>\n"
+ }
+]

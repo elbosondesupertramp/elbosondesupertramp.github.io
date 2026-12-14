@@ -1,0 +1,34 @@
+[
+ {
+  "id": 792,
+  "parent": 0,
+  "author": "Carlos",
+  "is_author": false,
+  "date": "2020-12-04T16:35:26",
+  "content": "<p>Hola! Es la primera vez que escribo. Te leo siempre y te sigo en twitter. Soy de Argentina. Muy interesante tus artículos y de gran ayuda. Que opinión tiene de la suplementación con yodo. Generalmente tomo agua de filtro, con un gramo de sal, otro de cloruro de magnesio y una gota de lugol. Lo empecé a tomar por déficit. Pero no sé si es perjudicial a mediano plazo o hacerlo crónicamente.</p>\n<p>Saludos.</p>\n"
+ },
+ {
+  "id": 795,
+  "parent": 792,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-12-07T19:17:57",
+  "content": "<p>Hola Carlos, se agradece que me sigas y leas!<br />\nPues para no ser subjetivos, te recomendaría que miraras los niveles de yodo en una analítica, en un mineralograma por ejemplo, o investigaría las carencias que puede producir el déficit de yodo, la función tiroidea por ejemplo, ahora bien, como comentas igual ya no tienes déficit y puede resultar excesivo a largo plazo, si objetivas que el déficit de yodo ha desaparecido yo dejaría el lugol de manera diaria lo tomaría 1 o 2 veces por semana. Por otro lado el Mg es muy interesante suplementarse con el ya que aporta muchísimos beneficios ( habrá un artículo sobre ello), el Mg no lo dejaría.</p>\n<p>Un saludo!</p>\n"
+ },
+ {
+  "id": 866,
+  "parent": 0,
+  "author": "Isaac",
+  "is_author": false,
+  "date": "2021-08-20T09:21:59",
+  "content": "<p>Hola, sería un buen indicativo de temperatura las mediciones de temperatura por las pulseras tipo Fitbit?</p>\n"
+ },
+ {
+  "id": 867,
+  "parent": 866,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-08-21T18:29:14",
+  "content": "<p>Hola!<br />\nPues no lo se, no se como de fiabilidad/sensibilidad pueden ser. Ahora bien, habiendo termómetros infrarrojos y los de toda la vida, no me complicaría con las pulseras Fitbit</p>\n<p>Un saludo!</p>\n"
+ }
+]

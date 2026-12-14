@@ -1,0 +1,50 @@
+[
+ {
+  "id": 790,
+  "parent": 0,
+  "author": "Uriel",
+  "is_author": false,
+  "date": "2020-11-28T10:04:10",
+  "content": "<p>Muy interesante la informacion que compartes, el envio de andorra sale un pelin caro pero bueno es lo que hay jejeje.</p>\n"
+ },
+ {
+  "id": 793,
+  "parent": 790,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-12-07T19:11:32",
+  "content": "<p>Hola Uriel, gracias por el comentario.<br />\nsi, como comentas los gastos de envió es lo malo</p>\n"
+ },
+ {
+  "id": 803,
+  "parent": 0,
+  "author": "Roberto",
+  "is_author": false,
+  "date": "2020-12-20T11:18:05",
+  "content": "<p>Tremenda toda la información que aportas, enhorabuena y gracias por tu gran trabajo Eduardo¡</p>\n<p>¿Hay alguna posibilidad de poder contactar contigo de una manera más directa? Lo he intentado por twiter pero no puedo mandarte un mensaje directo.</p>\n<p>Un saludo crack.</p>\n"
+ },
+ {
+  "id": 808,
+  "parent": 803,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-12-25T09:54:03",
+  "content": "<p>Hola Roberto y gracias a ti tb por leer y perder algo de tiempo por el Bosón..<br />\nQue raro lo de twitter, comprobare la configuración de privacidad y así, por instagram : <a href=\"https://www.instagram.com/elbosondesupertramp/\" rel=\"nofollow ugc\">https://www.instagram.com/elbosondesupertramp/</a></p>\n<p>un saludo!</p>\n"
+ },
+ {
+  "id": 821,
+  "parent": 0,
+  "author": "Ruben",
+  "is_author": false,
+  "date": "2021-01-23T14:13:34",
+  "content": "<p>Buenas, te escribo porque me ha llamado la atención con la seguridad que recomiendas NO tomar finasteride oral, ya que esos efectos secundarios están en un mínimo porcentaje, los estudios avalados de hace casi 15 años con respecto a este uso hacen que el 99% de los médicos aún  sabiendo esos efectos que produce los recomiende sin  miedo alguno a sus pacientes, entonces te pregunto pero de una forma muy seria ya que me interesa tu opinión , puedes por favor explayarse más en decir por qué NO se recomienda pero en base a estudios y comprobaciones? Muchas gracias</p>\n"
+ },
+ {
+  "id": 823,
+  "parent": 821,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-01-28T09:26:28",
+  "content": "<p>Hola Ruben, como puedes apreciar en toda la línea de proyecto pelazo, muchos de los post son resúmenes de una persona que publica información interesante bajo el pseudomino de Sethh en Musclecoop, por lo que la seguridad con la que se afirma esto, es según su punto de vista. </p>\n<p>Gracias y un saludo!</p>\n"
+ }
+]

@@ -1,0 +1,12 @@
+{{- $kids := where .all "parent" .parent }}
+{{- with $kids }}
+<ol class="comment-list">
+  {{- range . }}
+  <li class="comment{{ if .is_author }} by-author{{ end }}" id="comment-{{ .id }}">
+    <p class="comment-meta"><strong>{{ .author }}</strong>{{ if .is_author }} (autor){{ end }}, <time datetime="{{ .date }}">{{ time.AsTime .date | time.Format ":date_long" }}</time></p>
+    <div class="comment-body">{{ .content | safeHTML }}</div>
+    {{ partial "comment-thread.html" (dict "all" $.all "parent" .id) }}
+  </li>
+  {{- end }}
+</ol>
+{{- end }}

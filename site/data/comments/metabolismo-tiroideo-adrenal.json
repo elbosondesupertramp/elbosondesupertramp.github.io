@@ -1,0 +1,66 @@
+[
+ {
+  "id": 745,
+  "parent": 0,
+  "author": "Uriel",
+  "is_author": false,
+  "date": "2020-09-05T16:35:16",
+  "content": "<p>Es bastante interesante este tema me he leído los dos libros de Matt Stone<br />\nEat for Heat<br />\nRecupérate de las dietas<br />\nEn general se mejora en todo y en efecto se sube de peso he pasado de 70,6 a 79,50.</p>\n<p>Jejej desde Marzo y en este peso llevo más de 6 semanas así que creo (espero) que me he estancado y ahora supongo que habrá que revertir el proceso.</p>\n<p>Aprovecho para decirte que es muy interesante tu blog.</p>\n<p>Un saludo</p>\n"
+ },
+ {
+  "id": 746,
+  "parent": 745,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-09-06T16:38:44",
+  "content": "<p>Hola Uriel, gracias por leer mi blog y por el comentario!<br />\nun saludo!</p>\n"
+ },
+ {
+  "id": 766,
+  "parent": 0,
+  "author": "María",
+  "is_author": false,
+  "date": "2020-10-27T10:54:46",
+  "content": "<p>Buenísimo como siempre Eduardo. Sabes donde puedo conseguir algún libro en español sobre Ray Peat </p>\n<p>Un saludo crack</p>\n"
+ },
+ {
+  "id": 768,
+  "parent": 766,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-10-29T17:14:20",
+  "content": "<p>Hola María gracias de antebrazo, sobre libros en español de Ray Peat, no conozco ninguno :( si te sirve esta web donde hay mucha información sobre el tema Peat: </p>\n<p><a href=\"https://www.functionalps.com/blog/\" rel=\"nofollow ugc\">https://www.functionalps.com/blog/</a></p>\n<p>Un saludo!</p>\n"
+ },
+ {
+  "id": 776,
+  "parent": 768,
+  "author": "María",
+  "is_author": false,
+  "date": "2020-11-17T21:53:01",
+  "content": "<p>Gracias Eduardo</p>\n"
+ },
+ {
+  "id": 782,
+  "parent": 776,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-11-18T08:25:51",
+  "content": "<p>De nada! :)</p>\n"
+ },
+ {
+  "id": 882,
+  "parent": 768,
+  "author": "gabriela",
+  "is_author": false,
+  "date": "2021-11-03T11:23:16",
+  "content": "<p>genioooooo gracias !!! tu blog es una genialidad !!!! me lo devore !!!</p>\n"
+ },
+ {
+  "id": 886,
+  "parent": 882,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-11-03T18:58:36",
+  "content": "<p>Muchas gracias! de verdad gracias, me alegro que sea de ayuda!<br />\nUn saludo!</p>\n"
+ }
+]

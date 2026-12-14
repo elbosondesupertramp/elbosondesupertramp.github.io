@@ -1,0 +1,18 @@
+[
+ {
+  "id": 48,
+  "parent": 0,
+  "author": "Jesús",
+  "is_author": false,
+  "date": "2019-07-12T21:01:26",
+  "content": "<p>Hola Eduardo, Ray Peat también recomienda zanahoria cruda con aceite de coco en ayunas para luchar contra las endotoxinas.<br />\nSaludos!</p>\n"
+ },
+ {
+  "id": 49,
+  "parent": 48,
+  "author": "admin",
+  "is_author": true,
+  "date": "2019-07-13T10:18:59",
+  "content": "<p>Hola muy buenas Jesús, gracias por el comentario!<br />\nY si tienes razon la fibra de la zanahoria absorbe el estrógeno y reduce la endotoxina, y es bastante saludable a nivel intestinal así como el vinagre de manzana.<br />\nSon buenos apuntes proporcionados por Ray Peat<br />\nTengo información recopilada sobre la salud intestinal, SIBO, así como recomendaciones para facilitar la digestión, escribiré y subiré un post sobre este tema más adelante.</p>\n<p>Un saludo!</p>\n"
+ }
+]

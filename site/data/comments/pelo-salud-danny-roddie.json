@@ -1,0 +1,34 @@
+[
+ {
+  "id": 347,
+  "parent": 0,
+  "author": "Isabel",
+  "is_author": false,
+  "date": "2020-03-12T11:15:54",
+  "content": "<p>Interesante, podías explixar cómo te lavas el cabello,(duracion, frecuencia, ritmo,), productos utilizados.Gracias por tu aportación profesional desinteresada.</p>\n"
+ },
+ {
+  "id": 350,
+  "parent": 347,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-03-12T16:54:04",
+  "content": "<p>Hola Isabel! la respuesta a tu pregunta esta en el post de la semana que viene&#8230;tendrás que estar pendiente jeje</p>\n<p>Gracias por comentar y un saludo!</p>\n"
+ },
+ {
+  "id": 418,
+  "parent": 0,
+  "author": "Pelazo error",
+  "is_author": false,
+  "date": "2020-04-12T06:40:53",
+  "content": "<p>Parece que hay un error en la web. Al darle a <a href=\"/proyecto-pelazo/\" rel=\"ugc\">/proyecto-pelazo/</a> salen todos los post de la categoría.<br />\nPero parece que hay un post con el mismo nombre, y al darle a «Leer más» te vuelve a llevar a la categoría, y el post «/proyecto-pelazo/» no se puede leer de ninguna forma.</p>\n"
+ },
+ {
+  "id": 419,
+  "parent": 418,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-04-12T09:50:21",
+  "content": "<p>Hola, gracias por avisar!</p>\n<p>Ya esta solucionado, un saludo!</p>\n"
+ }
+]

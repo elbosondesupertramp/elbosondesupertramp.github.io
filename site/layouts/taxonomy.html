@@ -1,0 +1,10 @@
+{{ define "main" }}
+<div class="wrap-narrow listing">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <ul class="cat-list">
+    {{- range .Data.Terms.ByCount }}
+    <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> <span class="count">{{ .Count }}</span></li>
+    {{- end }}
+  </ul>
+</div>
+{{ end }}

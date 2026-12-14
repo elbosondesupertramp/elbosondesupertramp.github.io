@@ -1,0 +1,14 @@
+{{- /* One post in a list. Context: the post page. */ -}}
+<article class="entry{{ if .Params.image }} has-thumb{{ end }}">
+  <div class="entry-text">
+    <h3 class="entry-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <p class="meta">
+      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+      {{- with .GetTerms "categories" }}, en {{ range $i, $c := . }}{{ if $i }} y {{ end }}<a href="{{ $c.RelPermalink }}">{{ $c.LinkTitle }}</a>{{ end }}{{ end }}
+    </p>
+    {{- with .Params.excerpt }}<p class="entry-summary">{{ . }}</p>{{ end }}
+  </div>
+  {{- with .Params.image }}
+  <a class="entry-thumb" href="{{ $.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ . }}" alt="" loading="lazy" decoding="async"></a>
+  {{- end }}
+</article>

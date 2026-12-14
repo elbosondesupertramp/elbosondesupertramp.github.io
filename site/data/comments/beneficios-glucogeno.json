@@ -1,0 +1,58 @@
+[
+ {
+  "id": 1172,
+  "parent": 0,
+  "author": "Chema Marteles",
+  "is_author": false,
+  "date": "2023-09-17T09:03:33",
+  "content": "<p>Muy útil y preciso a la hora de entender como aplicar los conceptos.</p>\n"
+ },
+ {
+  "id": 1177,
+  "parent": 0,
+  "author": "Marijose",
+  "is_author": false,
+  "date": "2023-09-19T13:18:24",
+  "content": "<p>Hola! No me deja pasar a las anteriores páginas de artículos. Siempre sale la de inicio. Se puede resolver el problema? Un saludo.</p>\n"
+ },
+ {
+  "id": 1206,
+  "parent": 0,
+  "author": "María jose",
+  "is_author": false,
+  "date": "2023-09-24T19:31:33",
+  "content": "<p>Hola! Por que no deja ver los artículos anteriores? Doy a otras paginas y siempre sale la ultima. Un saludo.</p>\n"
+ },
+ {
+  "id": 1225,
+  "parent": 1172,
+  "author": "admin",
+  "is_author": true,
+  "date": "2023-09-27T06:57:52",
+  "content": "<p>Hola Chema! Gracias!</p>\n"
+ },
+ {
+  "id": 1226,
+  "parent": 1206,
+  "author": "admin",
+  "is_author": true,
+  "date": "2023-09-27T06:58:33",
+  "content": "<p>Hola gracias por avisar! ni idea por que ocurre veremos a ver como corregirlo..</p>\n"
+ },
+ {
+  "id": 1408,
+  "parent": 0,
+  "author": "pepe",
+  "is_author": false,
+  "date": "2023-12-14T08:46:57",
+  "content": "<p>buen articulo</p>\n"
+ },
+ {
+  "id": 1409,
+  "parent": 0,
+  "author": "Anónimo",
+  "is_author": false,
+  "date": "2023-12-14T08:47:52",
+  "content": "<p>a ver cuando subes otro</p>\n"
+ }
+]

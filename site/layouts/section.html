@@ -1,0 +1,16 @@
+{{ define "main" }}
+<div class="wrap-narrow listing">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <p class="page-intro">{{ len .RegularPages }} artículos desde 2019, del más reciente al más antiguo.</p>
+  {{- range .RegularPages.GroupByDate "2006" }}
+  <section class="year" aria-labelledby="y{{ .Key }}">
+    <h2 class="year-title" id="y{{ .Key }}">{{ .Key }}</h2>
+    <ul class="archive-list">
+      {{- range .Pages }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format "2 Jan" }}</time></li>
+      {{- end }}
+    </ul>
+  </section>
+  {{- end }}
+</div>
+{{ end }}

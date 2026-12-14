@@ -1,0 +1,18 @@
+[
+ {
+  "id": 937,
+  "parent": 0,
+  "author": "Marijose",
+  "is_author": false,
+  "date": "2022-11-12T09:48:29",
+  "content": "<p>Muy interesante. Me encantó el artículo. Muchas gracias. Me gusta mucho el blog.</p>\n"
+ },
+ {
+  "id": 938,
+  "parent": 937,
+  "author": "admin",
+  "is_author": true,
+  "date": "2022-11-14T10:07:38",
+  "content": "<p>Hola, gracias! :)</p>\n"
+ }
+]

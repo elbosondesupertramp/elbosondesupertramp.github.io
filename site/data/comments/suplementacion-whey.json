@@ -1,0 +1,34 @@
+[
+ {
+  "id": 568,
+  "parent": 0,
+  "author": "Lidia",
+  "is_author": false,
+  "date": "2020-05-23T10:22:22",
+  "content": "<p>Puede que deportistas de alto nivel puedan encontrar buneficios en tomar varios tipos de proteína, pero para la gente normal no creo que haya diferencia entre tomar proteína whey, caseína u otros tipos, al fín y al cabo, con llegar al mínimo de proteínas diarias no hay casi diferencias.</p>\n"
+ },
+ {
+  "id": 573,
+  "parent": 568,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-05-25T08:23:26",
+  "content": "<p>Hola Lidia, gracias por comentar. Bajo mi punto de vista la diferencia principal es por la forma de tratamiento de ambas y la diferente exposición a la glicación de dichos suplementos entre otros puntos, que trato en el post. Para mi importantes de cara a la salud. </p>\n<p>Un saludo!</p>\n"
+ },
+ {
+  "id": 688,
+  "parent": 0,
+  "author": "Sandra",
+  "is_author": false,
+  "date": "2020-07-27T20:48:42",
+  "content": "<p>Como deportista, he tenido varios fracasos de dietas de adelgazamiento, hasta encontrar el sistema que me ha funcionado. Consumo proteína whey de alto valor biológico. Me ayuda a recuperar y mantener la masa muscular que pierdo tras los entrenamientos intensos que realizo.<br />\nPara mi, la mejor proteína es la aislada, porque tiene una alta biodisponibilidad y me proporciona todos los aminoácidos que mi cuerpo necesita. Es de fácil digestión y al sentirme saciada, me ayuda a mantener el peso que necesito para rendir.</p>\n"
+ },
+ {
+  "id": 692,
+  "parent": 688,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-07-31T17:47:34",
+  "content": "<p>Hola Sandra, gracias por comentar. Pero, no se pierde masa muscular durante los entrenamientos como comentas.<br />\nUn saludo!</p>\n"
+ }
+]

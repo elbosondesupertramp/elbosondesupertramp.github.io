@@ -1,0 +1,18 @@
+[
+ {
+  "id": 383,
+  "parent": 0,
+  "author": "Javier",
+  "is_author": false,
+  "date": "2020-03-28T13:01:01",
+  "content": "<p>Buen articulo, los graficos son muy representativos y despejan muchas dudas</p>\n<p>Me sorprende, el sin sentido de seguir recomendando las grasas poli incluso para fritura. </p>\n<p>Supongo que son intereses económicos que dejan en evidencia el control que<br />\nalgunas empresas tienen sobre el gobierno.</p>\n"
+ },
+ {
+  "id": 384,
+  "parent": 383,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-03-28T19:05:46",
+  "content": "<p>Hola Javier. Gracias por comentar, me alegro de que te haya hecho pensar un poco esta información.<br />\nSi, no se el por que de la causa y tampoco cambiaría mucho la cuestión. Ahora lo principal es limitar su consumo y sobre todo no abusar de las PUFAS que a largo plazo puede ser muy perjudicial para la salud.</p>\n<p>Un saludo!</p>\n"
+ }
+]

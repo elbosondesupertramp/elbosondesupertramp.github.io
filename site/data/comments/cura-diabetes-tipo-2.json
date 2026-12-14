@@ -1,0 +1,18 @@
+[
+ {
+  "id": 87,
+  "parent": 0,
+  "author": "Vicente",
+  "is_author": false,
+  "date": "2019-10-30T12:22:27",
+  "content": "<p>Hola Eduardo. Hay un punto del artículo que me ha chocado. Dieta cetogénica + ayunos prolongados pueden disminuir la función tiroidea y disminuir así la tasa metabólica, con las consecuentes complicaciones. ¿Cómo evitarías esto?</p>\n"
+ },
+ {
+  "id": 89,
+  "parent": 87,
+  "author": "admin",
+  "is_author": true,
+  "date": "2019-10-31T09:44:27",
+  "content": "<p>Hola Vicente, pues fácil, no haciendo ayunos prolongados (no de forma continuada, es decir, yo realizo ayunos «largos» de 2-5 dias aproximadamente pero cada 6 o 8 meses por dar una cifra y siempre en épocas de 0 estrés), y no llevando una dieta cetogénica con ayuno intermitente 16/8h.<br />\nEn mi dia a dia, yo realizo un ayuno intermitente de 16/8h combinado con una dieta alta en carbohidratos simples como escribo en mi web, al final es adherencia y ver qué es lo que mejor funciona a cada uno.<br />\nUn saludo!</p>\n"
+ }
+]

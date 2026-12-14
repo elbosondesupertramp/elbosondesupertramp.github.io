@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="wrap-narrow listing">
+  <h1 class="page-title">Esta página no existe</h1>
+  <p class="page-intro">Puede que el enlace sea antiguo o tenga un error. Busca el artículo o consulta el archivo completo.</p>
+  <form class="search-box" action="{{ "/buscar/" | relURL }}" role="search">
+    <label for="q404">Buscar en el blog</label>
+    <div class="search-row">
+      <input id="q404" name="q" type="search">
+      <button type="submit">Buscar</button>
+    </div>
+  </form>
+  <p class="more"><a href="{{ "/archivo/" | relURL }}">Ver el archivo completo</a></p>
+</div>
+{{ end }}

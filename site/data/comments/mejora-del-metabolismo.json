@@ -1,0 +1,90 @@
+[
+ {
+  "id": 833,
+  "parent": 0,
+  "author": "Maria",
+  "is_author": false,
+  "date": "2021-04-08T11:07:59",
+  "content": "<p>Excelente como siempre.</p>\n"
+ },
+ {
+  "id": 834,
+  "parent": 0,
+  "author": "Mariajose",
+  "is_author": false,
+  "date": "2021-04-12T20:17:32",
+  "content": "<p>Magnífico artículo. Muchas gracias!!</p>\n"
+ },
+ {
+  "id": 835,
+  "parent": 0,
+  "author": "Marijose",
+  "is_author": false,
+  "date": "2021-04-13T14:12:38",
+  "content": "<p>Magnífico artículo. Muchas gracias!!</p>\n"
+ },
+ {
+  "id": 836,
+  "parent": 833,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-04-14T17:56:42",
+  "content": "<p>Hola Maria, gracias!</p>\n"
+ },
+ {
+  "id": 837,
+  "parent": 835,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-04-14T17:57:03",
+  "content": "<p>A ti por leerlo, un saludo!</p>\n"
+ },
+ {
+  "id": 869,
+  "parent": 0,
+  "author": "Laura",
+  "is_author": false,
+  "date": "2021-10-01T07:43:29",
+  "content": "<p>Te acabo de encontrar y quiero que sepas que tienes en mi una seguidora/aprendiz por siempre. Muchas gracias por tus artículos.</p>\n"
+ },
+ {
+  "id": 871,
+  "parent": 869,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-10-16T07:54:45",
+  "content": "<p>Hola Laura, muchas gracias! Siempre es de agradecer el feedback positivo</p>\n<p>Un saludo!</p>\n"
+ },
+ {
+  "id": 873,
+  "parent": 0,
+  "author": "Maria",
+  "is_author": false,
+  "date": "2021-10-25T21:09:33",
+  "content": "<p>Queremos más artículos, eres muy bueno y aportas mucho.</p>\n"
+ },
+ {
+  "id": 874,
+  "parent": 873,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-10-26T17:59:14",
+  "content": "<p>Hola María, los pelos de punta al leerte! Muchas gracias por el comentario de verdad!<br />\nSi, llevo una temporada sin publicar nuevos artículos, estoy dedicando mi tiempo a otras cosas, sobre todo a leer libros que tengo atrasados y aun con todo sigo investigando temas que interesan y escribiendo lo que voy aprendiendo, en cuanto repase lo escrito y optimice un poco la SEO de los nuevos artículos, saldrán!<br />\nDe nuevo, gracias!<br />\nUn saludo!</p>\n"
+ },
+ {
+  "id": 881,
+  "parent": 0,
+  "author": "gabriela",
+  "is_author": false,
+  "date": "2021-11-02T22:24:17",
+  "content": "<p>hola !!! excelente articulo, me aclara muchísimo tengo el intestino muy inflamado SiBO baja cloridia en estomago y estoy en menopausia con muchísimo insomnio eh tenido que tomar superior de aromatasa hace tres años dime que podrías leer libro o hacer para mejorar mi condición te agradezco cualquier aporte que pueda ayudarme  muchas gracias</p>\n"
+ },
+ {
+  "id": 885,
+  "parent": 881,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-11-03T18:57:56",
+  "content": "<p>Hola de nuevo Gabriela, pues no entiendo muy bien la pregunta, pero yo todo lo que se esta en el Bosón, prueba a cambiar hacia el estilo de vida pro-metabolico que propongo en el Bosón</p>\n<p>Un saludo y gracias!</p>\n"
+ }
+]

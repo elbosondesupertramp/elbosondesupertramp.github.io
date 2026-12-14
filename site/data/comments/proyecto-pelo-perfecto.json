@@ -1,0 +1,106 @@
+[
+ {
+  "id": 364,
+  "parent": 0,
+  "author": "Potato",
+  "is_author": false,
+  "date": "2020-03-19T12:10:02",
+  "content": "<p>Felicidades Bro, muy cuidado.</p>\n"
+ },
+ {
+  "id": 365,
+  "parent": 0,
+  "author": "Oscar Palacios",
+  "is_author": false,
+  "date": "2020-03-19T12:32:29",
+  "content": "<p>Qué grande!!!</p>\n<p>1. Lavate el pelo todos los días. Ve rotando de champú. Y deja actuar a este 1h. Ketoconazol mola mucho.<br />\n2. Encuentra el minoxidil y finasteride mas sostenible a largo plazo para ti.<br />\n3. Diseña una vida con el estres medido, que no tienda a la inflamación crónica. ( Evitar entrenos espartanos de 3h, todo el dia estresado en el trabajo, todo el dia en conflicto con tu pareja, etc)</p>\n"
+ },
+ {
+  "id": 369,
+  "parent": 364,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-03-20T11:02:25",
+  "content": "<p>Gracias Potato!</p>\n"
+ },
+ {
+  "id": 370,
+  "parent": 365,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-03-20T11:03:11",
+  "content": "<p>Eso es! Gracias por el comentario Oscar!</p>\n"
+ },
+ {
+  "id": 797,
+  "parent": 0,
+  "author": "Diego",
+  "is_author": false,
+  "date": "2020-12-12T22:59:43",
+  "content": "<p>El Tee tree oil como el resto de los aceites esenciales generan ginecomastia, tanto Sethh como en páginas como NCBI se menciona por favor quitalos de los consejos para evitar trastocar el eje, ya de por sí delicado, de los alopecicos. Promueven la hiperprolactinemia y la suba estrogenica. Por el resto muy bueno el artículo. Saludos</p>\n"
+ },
+ {
+  "id": 798,
+  "parent": 364,
+  "author": "Diego",
+  "is_author": false,
+  "date": "2020-12-13T06:11:36",
+  "content": "<p>El Tee tree oil como el resto de los aceites esenciales generan ginecomastia, tanto Sethh como en páginas como NCBI se menciona por favor quitalos de los consejos para evitar trastocar el eje, ya de por sí delicado, de los alopecicos. Promueven la hiperprolactinemia y la suba estrogenica. Por el resto muy bueno el artículo. Saludos</p>\n"
+ },
+ {
+  "id": 800,
+  "parent": 798,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-12-16T11:31:54",
+  "content": "<p>Hola, gracias por el comentario.<br />\n¿Uso oral o tópico?  Las aplicaciones tópicas del mismo dudo mucho que produzcan ginecomastia<br />\nUn saludo!</p>\n"
+ },
+ {
+  "id": 855,
+  "parent": 0,
+  "author": "Susana",
+  "is_author": false,
+  "date": "2021-07-14T06:14:28",
+  "content": "<p>Buenos dias</p>\n<p>Tengo que decir a favor de la cafeina que tenia mucha perdida de pelo y aunque siempre he comprado el champu y el tonico con cafeina de rocarahir y me imagino que alopecin ira igual de bien. Me detuvo la caida y me crece mas el pelo.</p>\n"
+ },
+ {
+  "id": 857,
+  "parent": 0,
+  "author": "Jose Luis",
+  "is_author": false,
+  "date": "2021-07-30T19:12:40",
+  "content": "<p>Al respecto, este producto es interesante. Este enlace esta caído no se ve el producto.</p>\n"
+ },
+ {
+  "id": 859,
+  "parent": 0,
+  "author": "Jig",
+  "is_author": false,
+  "date": "2021-08-16T19:10:10",
+  "content": "<p>Hola, este párrafo está bien???</p>\n<p>«Es cierto que si la alopecia está en fases muy iniciales sin ser muy agresiva puede valer solo con finasteride, pero, a largo plazo, lo que funciona es minoxidil y finasteride»</p>\n<p>O quisiste decir «puede valer solo con Minoxidil»</p>\n<p>Saludis</p>\n"
+ },
+ {
+  "id": 862,
+  "parent": 855,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-08-20T08:24:01",
+  "content": "<p>Hola Susana, gracias por el aporte! :)</p>\n"
+ },
+ {
+  "id": 863,
+  "parent": 857,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-08-20T08:24:41",
+  "content": "<p>Hola Jose Luis gracias por el comentario!<br />\nMirare cuando pueda alguna solución al enlace</p>\n"
+ },
+ {
+  "id": 865,
+  "parent": 859,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-08-20T08:28:57",
+  "content": "<p>Hola, no no, la ecuación es completa siempre con minox+finas!<br />\nUn saludo!</p>\n"
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "id": 981,
+  "parent": 0,
+  "author": "Anon",
+  "is_author": false,
+  "date": "2023-05-19T21:46:01",
+  "content": "<p>Muy interesante ¿conoces a Marcus Filly? Creo que la metodologia de ejercicio que propone va muy en la linea de tus articulos</p>\n"
+ },
+ {
+  "id": 983,
+  "parent": 981,
+  "author": "admin",
+  "is_author": true,
+  "date": "2023-05-23T09:36:31",
+  "content": "<p>Hola gracias por leer y comentar!<br />\nPues, ni idea de quien es, le echare un vistazo<br />\nun saludo!</p>\n"
+ }
+]

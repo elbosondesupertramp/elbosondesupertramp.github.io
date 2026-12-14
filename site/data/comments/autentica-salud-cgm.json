@@ -1,0 +1,50 @@
+[
+ {
+  "id": 791,
+  "parent": 0,
+  "author": "Marijose",
+  "is_author": false,
+  "date": "2020-11-30T16:06:11",
+  "content": "<p>Muy interesante el artículo, como siempre. Un saludo.</p>\n"
+ },
+ {
+  "id": 794,
+  "parent": 791,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-12-07T19:11:57",
+  "content": "<p>Hola Mari Jose, gracias por el «como siempre»<br />\nun saludo!</p>\n"
+ },
+ {
+  "id": 825,
+  "parent": 0,
+  "author": "Uriel",
+  "is_author": false,
+  "date": "2021-02-08T07:58:08",
+  "content": "<p>Cuando hablas de perder peso saludablamente. «generar un deficit de 200-300 kcal» y aumentar el NEAT.<br />\nQue formula utlizas para obtener las kcal de mantenimiento (alguna web) ?</p>\n"
+ },
+ {
+  "id": 827,
+  "parent": 825,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-02-10T10:58:39",
+  "content": "<p>Hola Uriel, siendo sincero, yp solo cuento gr de proteínas,no cuento kcal como tal, ni la típica formula de tasa metabólica de Harris-Benedict, me guió por porciones de comida, temperatura corporal y bascula semanal. Ya que, no tengo fines muy específicos de estética-rendimiento deportivo. Pero, no digo que no sirvan, yo trato de simplificarme la vida.</p>\n<p>El propósito del artículo es lanzar pinceladas sobre consejos o recomendaciones, en este caso para perder peso.Cada uno debería buscar su N=1.</p>\n<p>Un saludo!</p>\n"
+ },
+ {
+  "id": 828,
+  "parent": 0,
+  "author": "Uriel",
+  "is_author": false,
+  "date": "2021-02-12T13:16:55",
+  "content": "<p>Muchas gracias por contestar, y tienes razón hay que buscar la simplicidad, intentare andar mas jejeje y seguir un poco el sentido común.</p>\n"
+ },
+ {
+  "id": 829,
+  "parent": 828,
+  "author": "admin",
+  "is_author": true,
+  "date": "2021-02-18T19:40:04",
+  "content": "<p>De nada!</p>\n"
+ }
+]

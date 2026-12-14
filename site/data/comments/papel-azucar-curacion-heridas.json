@@ -1,0 +1,18 @@
+[
+ {
+  "id": 921,
+  "parent": 0,
+  "author": "Anónimo",
+  "is_author": false,
+  "date": "2022-06-30T01:16:57",
+  "content": "<p>esto es muy cierto</p>\n"
+ },
+ {
+  "id": 926,
+  "parent": 921,
+  "author": "admin",
+  "is_author": true,
+  "date": "2022-08-21T09:12:14",
+  "content": "<p>Hola, gracias por la aprobación!</p>\n"
+ }
+]

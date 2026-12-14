@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="{{ site.Language.Locale | default "es" }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{- /* 404.html is served at any path; anchor its relative links to the site root. */}}
+  {{- if eq .Kind "404" }}
+  <base href="{{ site.BaseURL }}">
+  <meta name="robots" content="noindex">
+  {{- end }}
+  {{ partial "head.html" . }}
+</head>
+<body class="{{ if .IsHome }}is-home{{ end }}">
+  <a class="skip" href="#main">Saltar al contenido</a>
+  {{ partial "header.html" . }}
+  <main id="main">
+    {{ block "main" . }}{{ end }}
+  </main>
+  {{ partial "footer.html" . }}
+</body>
+</html>

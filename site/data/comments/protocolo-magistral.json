@@ -1,0 +1,82 @@
+[
+ {
+  "id": 924,
+  "parent": 0,
+  "author": "Juan",
+  "is_author": false,
+  "date": "2022-07-28T12:18:30",
+  "content": "<p>No entiendo muy bien lo de los recursos. Pones el champú de Amazon de ISDIN pero luego recomiendas otros como el Alpecin cafeina C1 que no enlazas. </p>\n<p>Sería recomendable también el de ISDIN? O mejor el de cafeína? O rotar?</p>\n"
+ },
+ {
+  "id": 928,
+  "parent": 924,
+  "author": "admin",
+  "is_author": true,
+  "date": "2022-08-21T09:14:38",
+  "content": "<p>Hola, rotar, variar, experimentar: N=1<br />\nUn saludo!</p>\n"
+ },
+ {
+  "id": 939,
+  "parent": 0,
+  "author": "Kellan",
+  "is_author": false,
+  "date": "2022-11-27T16:53:43",
+  "content": "<p>Hola. Lo primero, enhorabuena y agradecerte el blog y el currazo que te pegas, me extraña que un sitio así no tenga mas actividad.<br />\nLa información muy clara, la única duda que me surge es en la frecuencia y modo de aplicación del finasteride y/o dutasteride tópicos. El finas tópico se que es de uso diario, pero tenía entendido que con dutasteride mejor empezar con una aplicación semanal y a partir de ahí ver como funciona hasta un máximo de 3 aplicaciones semanales. Esto es correcto? Sería mas cómodo que con aplicación diaria y en teoría mas efectivo al ser el dutasteride más potente.<br />\nTambién he leído que lo ideal puede ser aplicar minox y finas en el mismo producto en vez de hacerlo en productos separados, al parecer el minox ayudaría de mejor manera a que el finas penetrase en la piel.  </p>\n<p>Gracias</p>\n"
+ },
+ {
+  "id": 940,
+  "parent": 0,
+  "author": "Kellan",
+  "is_author": false,
+  "date": "2022-11-27T19:18:21",
+  "content": "<p>Hola!</p>\n<p>Grandísima información!<br />\nUn par de dudas que me surgen son:<br />\nel dutas tópico hay que aplicarlo todos los días? Había leído de empezar con una dosis semanal y si va bien ampliar como mucho a 3.<br />\nEl minox y el finas/dutas tópicos sería recomendable aplicarlos en un mismo producto o por separado? Si es por separado, se podría aplicar el minox y acto seguido el finas?</p>\n<p>Gracias.</p>\n"
+ },
+ {
+  "id": 943,
+  "parent": 940,
+  "author": "admin",
+  "is_author": true,
+  "date": "2022-12-03T21:16:59",
+  "content": "<p>Hola, gracias!<br />\nsi, habría que aplicarlo todos los días y para «siempre», y mejor por separado, el orden da mas o menos igual<br />\nun saludo!</p>\n"
+ },
+ {
+  "id": 944,
+  "parent": 939,
+  "author": "admin",
+  "is_author": true,
+  "date": "2022-12-03T21:18:52",
+  "content": "<p>Hola! Pues como bien planteas, es un largo camino de investigación capilar, donde ver lo que le va mejor a cada uno es lo más importante&#8230; Prueba y error, observación, fotos para objetivar el proceso&#8230;<br />\nUn saludo!</p>\n"
+ },
+ {
+  "id": 951,
+  "parent": 0,
+  "author": "Anónimo",
+  "is_author": false,
+  "date": "2022-12-17T13:40:19",
+  "content": "<p>Hola, podrías hacer una entrada que no se ha hablado como aplicarse el minoxidil y la finasteride, si solo por las zonas que se tiene recesion o por todo el cuero cabelludo.</p>\n<p>También sería bonito que se hablara del uso del dermapen y del dermaroller para herir, con qué frecuencia, etc.</p>\n"
+ },
+ {
+  "id": 952,
+  "parent": 951,
+  "author": "admin",
+  "is_author": true,
+  "date": "2022-12-21T09:24:07",
+  "content": "<p>Hola buenas!<br />\nPues en principio en la zona mas perjudicada y como norma general en todo el scalp central evitando la zona parietal y occipital, ya que aquí los receptores de DHT en los folículos pilosos son mínimos&#8230;<br />\nY sobre lo de herir es un tema muy delicado, que mejor que se realice en clínicas con la pertinente esterilización, metodología, conocimiento&#8230;</p>\n"
+ },
+ {
+  "id": 965,
+  "parent": 0,
+  "author": "Senger",
+  "is_author": false,
+  "date": "2023-01-31T14:16:11",
+  "content": "<p>Buenísima información! Todo el foro en general, pero estoy cartoneando por arriba y estoy informandome y armando una rutina con tratamiento tópico. Mi duda es sobre el casco laser, que sin ser la panacea todo suma, pero nunca he comprado en aliexpress y tengo la duda de si ese casco que enlazas puede ser efectivo. A priori los LEDs tienen la potencia necesaria y parece que también la longitud de onda correcta, pero el hecho de haber tanta diferencia de precio en comparación con otros que ofrecen algo de similares características me deja confuso.</p>\n<p>Un saludo</p>\n"
+ },
+ {
+  "id": 966,
+  "parent": 965,
+  "author": "admin",
+  "is_author": true,
+  "date": "2023-02-03T17:14:35",
+  "content": "<p>Hola buenas, me alegro que te guste el blog! :)</p>\n<p>Pues siento comentarte que no te puedo especificar si realmente sera o no efectivo. Como comento en el articulo, la base es finas+minox tópicos, a partir de ahí menciono otras herramientas que sirven como potenciadores o satélites al tto base: finax+minox</p>\n<p>Un saludo!</p>\n"
+ }
+]

@@ -1,0 +1,9 @@
+{{ define "main" }}
+<div class="wrap-narrow listing">
+  <h1 class="page-title">{{ .Title }}</h1>
+  <p class="page-intro">{{ with .Description }}{{ . }} {{ end }}{{ len .Pages }} artículo{{ if ne (len .Pages) 1 }}s{{ end }}.</p>
+  {{- range .Pages }}
+    {{ partial "entry.html" . }}
+  {{- end }}
+</div>
+{{ end }}

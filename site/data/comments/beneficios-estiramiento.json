@@ -1,0 +1,18 @@
+[
+ {
+  "id": 769,
+  "parent": 0,
+  "author": "Marijose",
+  "is_author": false,
+  "date": "2020-10-30T15:38:18",
+  "content": "<p>Buen artículo. Completamente de acuerdo. Un saludo.</p>\n"
+ },
+ {
+  "id": 770,
+  "parent": 769,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-11-01T15:59:25",
+  "content": "<p>Hola Mari Jose, muchas gracias!</p>\n"
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {
+  "id": 783,
+  "parent": 0,
+  "author": "Lily",
+  "is_author": false,
+  "date": "2020-11-18T23:15:05",
+  "content": "<p>Valiosa información y súper interesante !!!!</p>\n"
+ },
+ {
+  "id": 784,
+  "parent": 783,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-11-19T08:13:11",
+  "content": "<p>Hola, muchas gracias! :)</p>\n"
+ }
+]

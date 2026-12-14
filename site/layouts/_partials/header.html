@@ -1,0 +1,16 @@
+<header class="site-header">
+  <div class="wrap header-row">
+    {{- if not .IsHome }}
+    <a class="wordmark" href="{{ "/" | relURL }}">El Bosón de SuperTramp</a>
+    {{- end }}
+    <a class="search-link" href="{{ "/buscar/" | relURL }}">Buscar</a>
+  </div>
+  <nav class="wrap site-nav" aria-label="Categorías">
+    <ul>
+      {{- $current := . }}
+      {{- range site.Menus.main }}
+      <li><a href="{{ .URL }}"{{ if $current.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+      {{- end }}
+    </ul>
+  </nav>
+</header>

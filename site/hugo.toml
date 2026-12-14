@@ -1,0 +1,92 @@
+baseURL = "https://elbosondesupertramp.space/"
+locale = "es-ES"
+defaultContentLanguage = "es"
+title = "El Bosón de SuperTramp"
+# Turns every root-relative link ("/slug/", "/wp-content/...") into a relative
+# one, so the same build works on username.github.io/repo/ and on the real domain.
+relativeURLs = true
+enableRobotsTXT = true
+timeZone = "Europe/Madrid"
+
+[pagination]
+  pagerSize = 500
+
+[params]
+  description = "Resúmenes y comentarios sobre investigación, libros, rendimiento deportivo, metabolismo y salud. Mi N=1."
+  author = "Eduardo Sanz"
+  twitter = "https://twitter.com/Supertramp027"
+  instagram = "https://www.instagram.com/elbosondesupertramp/"
+  # Free, cookie-free visitor stats: create a site at https://www.goatcounter.com
+  # and put its code here (e.g. "boson" for boson.goatcounter.com). Empty = off.
+  goatcounter = ""
+  # Canonical address search engines should treat as the original. Keep it on the
+  # real domain while that domain points at the site; change it if the site ever
+  # lives only on github.io.
+  canonicalBase = "https://elbosondesupertramp.space/"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+# Same URLs as WordPress: /post-slug/ and /category-slug/
+[permalinks]
+  [permalinks.page]
+    posts = "/:slug/"
+  [permalinks.term]
+    categories = "/:slug/"
+    tags = "/etiqueta/:slug/"
+
+[outputs]
+  home = ["HTML", "RSS", "SearchIndex"]
+  section = ["HTML"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
+
+[outputFormats.SearchIndex]
+  mediaType = "application/json"
+  baseName = "search-index"
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.RSS]
+  baseName = "feed"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[sitemap]
+  changeFreq = "monthly"
+
+[menus]
+  [[menus.main]]
+    name = "Artículos"
+    pageRef = "/categories/artículos"
+    weight = 1
+  [[menus.main]]
+    name = "A hombros de gigantes"
+    pageRef = "/categories/a-hombros-de-gigantes"
+    weight = 2
+  [[menus.main]]
+    name = "Metabolismo y Hormonas"
+    pageRef = "/categories/metabolismo-y-hormonas"
+    weight = 3
+  [[menus.main]]
+    name = "Hipertrofia y Fuerza"
+    pageRef = "/categories/hipertrofia-y-fuerza"
+    weight = 4
+  [[menus.main]]
+    name = "Proyecto Pelazo"
+    pageRef = "/categories/proyecto-pelazo"
+    weight = 5
+  [[menus.main]]
+    name = "Comentarios de Libros"
+    pageRef = "/categories/comentarios-de-libros"
+    weight = 6
+  [[menus.main]]
+    name = "Píldoras"
+    pageRef = "/categories/píldoras"
+    weight = 7
+
+# Imported WordPress posts are raw HTML files; allow them as content.
+[security]
+  allowContent = ['.*']

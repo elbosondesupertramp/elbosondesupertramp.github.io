@@ -1,0 +1,18 @@
+{{ define "main" }}
+<div class="wrap-narrow listing">
+  <h1 class="page-title">Buscar</h1>
+  <form class="search-box" role="search" id="search-form">
+    <label for="q">Busca por tema, libro o autor</label>
+    <div class="search-row">
+      <input id="q" name="q" type="search" autocomplete="off" placeholder="tiroides, magnesio, Ray Peat…">
+      <button type="submit">Buscar</button>
+    </div>
+  </form>
+  <p class="search-status" id="search-status" aria-live="polite"></p>
+  <div id="search-results"></div>
+  <a id="search-index" hidden href="{{ "/search-index.json" | relURL }}">índice</a>
+  <noscript><p>La búsqueda necesita JavaScript. También puedes ver el <a href="{{ "/archivo/" | relURL }}">archivo completo</a>.</p></noscript>
+</div>
+{{ $js := resources.Get "js/search.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ end }}

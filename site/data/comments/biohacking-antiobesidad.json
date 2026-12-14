@@ -1,0 +1,26 @@
+[
+ {
+  "id": 390,
+  "parent": 0,
+  "author": "Jstwheels",
+  "is_author": false,
+  "date": "2020-03-30T08:55:23",
+  "content": "<p>Mejor ejercicio antes, por el bien de no vomitar la comida&#8230; Y por el efecto que comer debe activar el sistema parasimpático de relajación, con lo que habría que plantear cuanto, que y cuando se debe comer</p>\n"
+ },
+ {
+  "id": 391,
+  "parent": 390,
+  "author": "admin",
+  "is_author": true,
+  "date": "2020-03-30T17:07:35",
+  "content": "<p>Hola, ejercicio suave y ligero como andar es al que me refiero.</p>\n"
+ },
+ {
+  "id": 856,
+  "parent": 0,
+  "author": "Francis",
+  "is_author": false,
+  "date": "2021-07-26T04:29:29",
+  "content": "<p>Contexto. Obvio.</p>\n"
+ }
+]
